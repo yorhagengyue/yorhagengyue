@@ -1,0 +1,13 @@
+<svg viewBox="0 0 48 40" width="144" height="120" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">
+<style>
+ @keyframes tap{0%,20%,27%,100%{transform:translateY(0)}22%,25%{transform:translateY(1px)}}
+ @keyframes glow{0%,33%,100%{opacity:1}44%,84%{opacity:.14}}
+ @keyframes signal{0%,100%{transform:scaleY(.32)}50%{transform:scaleY(1)}}
+ @keyframes nod{0%,80%,100%{transform:translateY(0)}90%{transform:translateY(-2px)}}
+ .tap{animation:tap 2.7s steps(1) infinite}
+ .spark{animation:glow 2.4s steps(3) infinite}
+ .sound{animation:signal .76s steps(4) infinite;transform-origin:0 19px}
+ .nod{animation:nod 3.2s steps(2) infinite}
+ @media(prefers-reduced-motion:reduce){g{animation:none!important}}
+</style><g style="animation-delay:0s" class="nod"><rect x="5" y="9" width="32" height="22" fill="#171c3b"/><rect x="4" y="10" width="34" height="20" fill="#171c3b"/><rect x="18" y="27" width="6" height="6" fill="#171c3b"/><rect x="17" y="28" width="8" height="4" fill="#171c3b"/><rect x="7" y="11" width="28" height="18" fill="#fa5943"/><rect x="6" y="12" width="30" height="16" fill="#fa5943"/><rect x="18" y="28" width="6" height="3" fill="#fa5943"/><rect x="7" y="7" width="12" height="19" fill="#171c3b"/><rect x="9" y="6" width="8" height="2" fill="#171c3b"/><rect x="17" y="8" width="4" height="20" fill="#171c3b"/><rect x="23" y="7" width="12" height="19" fill="#171c3b"/><rect x="25" y="6" width="8" height="2" fill="#171c3b"/><rect x="21" y="8" width="4" height="20" fill="#171c3b"/><rect x="9" y="8" width="9" height="17" fill="#fff7db"/><rect x="18" y="9" width="2" height="17" fill="#ffe16c"/><rect x="22" y="9" width="2" height="17" fill="#ffac3d"/><rect x="24" y="8" width="9" height="17" fill="#fff7db"/><rect x="9" y="24" width="9" height="2" fill="#ffe16c"/><rect x="24" y="24" width="9" height="2" fill="#ffe16c"/><rect x="11" y="12" width="5" height="1" fill="#474775"/><rect x="11" y="15" width="5" height="1" fill="#474775"/><rect x="11" y="18" width="5" height="1" fill="#474775"/><rect x="11" y="21" width="4" height="1" fill="#474775"/><rect x="29" y="8" width="3" height="7" fill="#fa5943"/><g style="animation-delay:0s" class="spark"><rect x="26" y="13" width="1" height="5" fill="#ffac3d"/><rect x="24" y="15" width="5" height="1" fill="#ffac3d"/></g><g style="animation-delay:-1s" class="spark"><rect x="29" y="19" width="1" height="5" fill="#209ca9"/><rect x="27" y="21" width="5" height="1" fill="#209ca9"/></g><g style="animation-delay:-1.2s" class="spark"><rect x="38" y="4" width="1" height="5" fill="#ffac3d"/><rect x="36" y="6" width="5" height="1" fill="#ffac3d"/></g></g>
+</svg>
