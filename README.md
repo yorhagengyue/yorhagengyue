@@ -9,6 +9,6 @@
 
 <a href="https://github.com/toffemoon/ai-interactive-story/pull/200"><img src="./art/book.svg" align="left" width="64" alt=""></a>**[Interactive Story](https://github.com/toffemoon/ai-interactive-story)**　[PR](https://github.com/toffemoon/ai-interactive-story/pull/200)<br>Reasoning improved the openings in our team’s blind test, but the average turn took 30.5 seconds instead of 11.4. I enabled it for the first two turns.
 
-<img src="./art/slides.svg" align="left" width="64" alt="">**StudyOS**<br>I built StudyOS to keep files, announcements and assignment briefs together for each Canvas course.
+<a href="https://github.com/yorhagengyue/StudyOS"><img src="./art/slides.svg" align="left" width="64" alt=""></a>**[StudyOS](https://github.com/yorhagengyue/StudyOS)**　[Try a lesson](https://yorhagengyue.github.io/StudyOS/)<br>I built StudyOS to keep files, announcements and assignment briefs together for each Canvas course.
 
 [Skyline source](./src/bay.mjs)
