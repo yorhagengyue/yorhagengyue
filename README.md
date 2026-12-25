@@ -3,7 +3,7 @@
   <img alt="Geng Yue · A penguin watches the train cross Marina Bay" src="./art/sunset.svg" width="100%">
 </picture>
 
-<a href="https://github.com/yorhagengyue/YoRHaDIve"><img src="./art/pad.svg" align="left" width="64" alt=""></a>**[spacedive](https://github.com/yorhagengyue/YoRHaDIve)**　[Download](https://github.com/yorhagengyue/YoRHaDIve/releases/latest)<br>Tell spacedive what you want done and it does it on your Windows PC or Mac. It runs on the ChatGPT account you already have, with no API key. The interface is in Chinese for now.
+<a href="https://github.com/yorhagengyue/spacedive"><img src="./art/pad.svg" align="left" width="64" alt=""></a>**[spacedive](https://github.com/yorhagengyue/spacedive)**　[Download](https://github.com/yorhagengyue/spacedive/releases/latest)<br>Tell spacedive what you want done and it does it on your Windows PC or Mac. It runs on the ChatGPT account you already have, with no API key. The interface is in Chinese for now.
 
 <a href="https://github.com/yorhagengyue/ripple"><img src="./art/voice.svg" align="left" width="64" alt=""></a>**[Ripple](https://github.com/yorhagengyue/ripple)**　[App Store](https://apps.apple.com/sg/app/ripple-health-ai/id6786394791)<br>Ripple checks in when Apple Watch readings fall outside your usual range. Our team, YoRHa, took [2nd runner-up](https://sg.linkedin.com/in/zicheng-liu-5b643b338#:~:text=Team%20YoRHa) in the Workato track at the [National AI Student Challenge 2026](https://aisdc.aisingapore.org/naisc-2026/).
 
